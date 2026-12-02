@@ -15,9 +15,12 @@ from datetime import date
 from dependency_risk_score import Package, Vulnerability, score_package
 
 pkg = Package(
-    name="example", version="1.0.0", last_release=date(2023, 1, 1),
-    maintainers=1, license="GPL-3.0-only",
-    vulnerabilities=(Vulnerability(id="GHSA-1", severity="high"),)
+    name="example",
+    version="1.0.0",
+    last_release=date(2023, 1, 1),
+    maintainers=1,
+    license="GPL-3.0-only",
+    vulnerabilities=(Vulnerability(id="GHSA-1", severity="high"),),
 )
 report = score_package(pkg, as_of=date(2026, 11, 6))
 print(f"{report.score} {report.level}: {','.join(report.reasons)}")
