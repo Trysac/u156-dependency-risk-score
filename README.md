@@ -4,7 +4,9 @@ Problem: Teams pick and keep dependencies without a consistent view of which one
 
 ## Installation
 
-Install via pip or your preferred package manager (uv add dependency-risk-score).
+```bash
+pip install "git+https://github.com/Trysac/u156-dependency-risk-score"
+```
 
 ## Usage
 
